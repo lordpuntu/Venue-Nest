@@ -14,9 +14,10 @@ backend/.env
 frontend/.env
 frontend/.env.local
 
-# Uploads
+# Uploads & Backups
 backend/uploads/*
 !backend/uploads/.gitkeep
+backend/backups/
 
 # Node
 frontend/node_modules/
