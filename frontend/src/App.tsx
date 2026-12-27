@@ -484,7 +484,9 @@ export default function App() {
         />
       )}
 
-      <ElevenLabsWidget onSelectHall={handleViewDetails} />
+      {view !== "owner-dashboard" && view !== "admin-dashboard" && (
+        <ElevenLabsWidget />
+      )}
     </div>
   );
 }
